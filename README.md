@@ -42,6 +42,16 @@ I enjoy working with **ETL and ELT pipelines, data lakes, data warehouses, data 
 ## ⚡ Workflow & Activity
 
 <!--START_SECTION:stats-->
+| Metric | Value |
+|---|---|
+| 📦 Public repositories | 35 |
+| ⭐ Total stars earned | 0 |
+| 🔨 Commits (last 30 days) | 18 |
+| 📈 Commits (last 365 days) | 170 |
+| 💻 Top languages | Python (12), Jupyter Notebook (5), C++ (1), Shell (1), HCL (1) |
+| 🕒 Latest active repo | [hamzatufai](https://github.com/hamzatufai/hamzatufai) |
+
+<sub>Auto-updated by GitHub Actions on 2026-12-12 09:58 UTC</sub>
 <!--END_SECTION:stats-->
 
 ## 🏆 Achievements
