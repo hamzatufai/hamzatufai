@@ -47,11 +47,11 @@ I enjoy working with **ETL and ELT pipelines, data lakes, data warehouses, data 
 | 📦 Public repositories | 36 |
 | ⭐ Total stars earned | 0 |
 | 🔨 Commits (last 30 days) | 21 |
-| 📈 Commits (last 365 days) | 171 |
+| 📈 Commits (last 365 days) | 170 |
 | 💻 Top languages | Python (12), Jupyter Notebook (5), JavaScript (2), C++ (1), Shell (1) |
-| 🕒 Latest active repo | [Spend_Mart_Application](https://github.com/hamzatufai/Spend_Mart_Application) |
+| 🕒 Latest active repo | [hamzatufai](https://github.com/hamzatufai/hamzatufai) |
 
-<sub>Auto-updated by GitHub Actions on 2026-12-15 09:10 UTC</sub>
+<sub>Auto-updated by GitHub Actions on 2026-12-16 05:24 UTC</sub>
 <!--END_SECTION:stats-->
 
 ## 🏆 Achievements
